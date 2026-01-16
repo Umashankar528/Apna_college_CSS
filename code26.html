@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input::placeholder{
+            color: purple;
+        }
+        button:hover{
+            background-color: red;
+            color: white;
+        }
+        a{
+            text-decoration: none;
+        }
+        a:hover{
+            color: red;
+        }
+        a:active{
+            color: aqua;
+        }
+        a:visited{
+            color:orange;
+        }
+        a:link{
+            color:green;
+        }
+       input:focus{
+        border: 3px solid purple;
+        outline: none;
+
+       }
+       button{
+        border: 3px solid purple;
+        outline: none;
+       }
+       input:checked{
+       outline: 5px solid green;
+       }
+       input:disabled{
+        background-color: #ccc;
+        cursor: not-allowed;
+       }
+      
+    </style>
+</head>
+<body>
+    <!-- selector:pseudo-class{
+        property:value;
+    } -->
+
+    <form action="">
+        <input type="text" name="" id="" placeholder="enter your name">
+        <button>click me!</button>
+        <input type="checkbox">I agree this terms and condition
+        <select name="" id="">
+            <option value="" selected disabled>select course</option>
+            <option value="">Diploma</option>
+            <option value="">Btech</option>
+            <option value="" >Mtech</option>
+            <option value="">BCA</option>
+            <option value="">MCA</option>
+        </select>
+        <input type="text" disabled>
+    </form>
+    <hr>
+    <a href="https://www.google.com" target="_">google</a>
+    <a href="https://www.facebook.com" target="_">google</a>
+</body>
+</html>

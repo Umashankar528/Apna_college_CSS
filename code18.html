@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      #outer{
+        height: 200px;
+        width: 200px;
+        background-color: pink;
+      }
+      #inner{
+        /* height: 1em; */
+        height:50%;
+        width: 20%;
+        margin: 10px;
+        padding: 10px;
+        background-color: yellow;
+      }
+      
+    </style>
+</head>
+<body>
+<!-- UNITS IN CSS
+relatives
+%
+em
+rem -->
+
+<div id="outer">
+    div1
+    <div id="inner"> div2</div>
+</div>
+<!-- vh: relative to 1% viewport height
+vw: relative to 1% viewport width -->
+<div style="background-color: red; height: 50vh;width: 100vh; display: inline-block;">height and width</div>
+</body>
+</html>

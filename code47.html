@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation shorthand(%)</title>
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: purple;
+            position: absolute;
+            top: 200px;
+            left: 200px;
+            animation: coloranimate 3s ease-in 1s infinite alternate-reverse;
+        }
+        @keyframes coloranimate {
+            0%{
+                left: 0px;
+                color: white;
+                background-color: yellow;
+            }
+            50%{
+                background-color: blue;
+            }
+            100%{
+                right: 10px;
+                color: white;
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+</body>
+
+</html`>

@@ -1,0 +1,25 @@
+h1{
+    color:red;
+    background-color: blue;
+}
+h2{
+    background-color:rgb(0,255,0);
+}
+p{
+    background-color: rgb(255,0,0);
+}
+h4{
+    background-color: rgb(0,0,255);
+}
+i{
+    background-color: #ff0000;
+}
+b{
+    background-color: #00ff00;
+}
+u{
+    background-color: #0000ff;
+}
+h6{
+    background-color: #ffff00;
+}
